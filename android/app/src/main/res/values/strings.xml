@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PlasmoScan</string>
+    <string name="subtitle">Apoio à triagem de malária em lâminas de sangue</string>
+    <string name="disclaimer">Ferramenta de APOIO para pesquisa e educação. Não substitui o exame feito por microscopista nem é um dispositivo médico registrado. Todo resultado precisa ser confirmado.</string>
+    <string name="take_photo">Fotografar lâmina</string>
+    <string name="pick_image">Escolher da galeria</string>
+    <string name="hint">Fotografe a lâmina pela ocular do microscópio (esfregaço fino corado por Giemsa, objetiva de 100x).</string>
+    <string name="analyzing">Analisando hemácias…</string>
+    <string name="no_model">Modelo não encontrado. Treine o modelo e copie plasmoscan.tflite para app/src/main/assets/ (veja o README).</string>
+    <string name="no_cells">Nenhuma hemácia encontrada. Verifique o foco, a iluminação e se a foto é de um esfregaço fino.</string>
+    <string name="error_image">Não foi possível abrir a imagem.</string>
+</resources>

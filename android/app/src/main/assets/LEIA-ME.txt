@@ -1,0 +1,5 @@
+Coloque aqui os arquivos gerados por ml/export_tflite.py:
+  - plasmoscan.tflite
+  - labels.txt
+  - model_meta.json
+Sem o plasmoscan.tflite o app abre, mas avisa que o modelo não foi encontrado.
